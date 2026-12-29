@@ -1,4 +1,4 @@
-# ShopAlpha — Updated E-Commerce Store (v2.1)
+# ShopAlpha — E-Commerce Store (v2.1)
 
 A local full-stack e-commerce demo built with Node.js, Express, SQLite, and vanilla JavaScript.
 

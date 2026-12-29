@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="12" fill="#e2e8f0"/>
+  <path d="M162 62c10 18 66 18 76 0l52 38-24 44-28-20v84H162v-84l-28 20-24-44 52-38z" fill="#334155"/>
+  <rect x="172" y="146" width="56" height="42" rx="10" fill="#1e293b"/>
+  <text x="200" y="242" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Cotton Hoodie</text>
+</svg>

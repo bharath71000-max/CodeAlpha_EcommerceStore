@@ -1,0 +1,41 @@
+:root { --bg: #f8fafc; --surface: #fff; --ink: #0f172a; --muted: #64748b; --primary: #2563eb; --border: #e2e8f0; }
+* { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 2rem; background: #0f172a; color: #fff; flex-wrap: wrap; position: sticky; top: 0; z-index: 10; }
+.brand { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.5px; }
+.brand span { color: #60a5fa; }
+#searchInput { flex: 1; max-width: 400px; padding: 0.6rem 0.9rem; border-radius: 8px; border: none; outline: none; }
+.nav-actions { display: flex; align-items: center; gap: 0.5rem; }
+.user-label { font-size: 0.9rem; color: #cbd5e1; margin-left: 0.25rem; }
+button { padding: 0.5rem 0.95rem; border: none; border-radius: 8px; cursor: pointer; background: #e2e8f0; color: var(--ink); font-weight: 600; transition: opacity 0.15s; }
+button:hover { opacity: 0.9; }
+button.primary { background: var(--primary); color: #fff; }
+button.pill { background: #1e293b; color: #fff; border: 1px solid #334155; }
+.toolbar { max-width: 1200px; margin: 1.25rem auto 0; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
+.chips { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+.chip { background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+.chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+#sortSelect { padding: 0.45rem 0.7rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.25rem; padding: 1.5rem 2rem 3rem; max-width: 1200px; margin: 0 auto; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.15s, box-shadow 0.15s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15,23,42,0.08); }
+.card img { width: 100%; height: 190px; object-fit: contain; padding: 0.5rem; background: #f1f5f9; }
+.card-body { padding: 1rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.5rem; border-radius: 99px; background: #eff6ff; color: var(--primary); margin-bottom: 0.4rem; }
+.card h3 { margin: 0.15rem 0; font-size: 1.05rem; }
+.meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.75rem; }
+.price { font-size: 1.15rem; font-weight: 800; margin: 0.25rem 0 0.75rem; }
+.modal { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: flex; align-items: center; justify-content: center; z-index: 20; }
+.modal.hidden, .hidden { display: none; }
+.modal-content { background: var(--surface); padding: 1.5rem; border-radius: 12px; width: 92%; max-width: 500px; position: relative; max-height: 85vh; overflow-y: auto; }
+.modal-content input { width: 100%; padding: 0.65rem; margin: 0.35rem 0; border: 1px solid var(--border); border-radius: 8px; }
+.close { position: absolute; right: 0.75rem; top: 0.75rem; background: transparent; font-size: 1.5rem; padding: 0 0.4rem; color: var(--muted); }
+.toggle-auth { color: var(--primary); cursor: pointer; font-size: 0.9rem; margin-top: 0.75rem; text-align: center; }
+.cart-row { display: flex; justify-content: space-between; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid var(--border); }
+.cart-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; }
+.order-card { border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; margin-bottom: 0.75rem; }
+.order-card ul { margin: 0.4rem 0 0; padding-left: 1.1rem; font-size: 0.9rem; color: var(--muted); }
+.toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: #0f172a; color: #fff; padding: 0.75rem 1.2rem; border-radius: 8px; font-size: 0.9rem; z-index: 30; box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+
+.nav-link { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; }
+.nav-link.active { background: #2563eb; color: #fff; border-color: #3b82f6; }

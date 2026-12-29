@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="12" fill="#0f172a"/>
+  <path d="M120 155v-25a80 80 0 0 1 160 0v25" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round"/>
+  <rect x="98" y="128" width="38" height="72" rx="16" fill="#2563eb"/>
+  <rect x="264" y="128" width="38" height="72" rx="16" fill="#2563eb"/>
+  <text x="200" y="236" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Wireless Headphones</text>
+</svg>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopAlpha — E-Commerce Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Shop<span>Alpha</span></div>
+    <input id="searchInput" type="search" placeholder="Search products, categories..." />
+    <nav class="nav-actions" aria-label="Primary Navigation">
+      <button id="homeBtn" class="nav-link active">Store</button>
+      <button id="cartBtn" class="nav-link">Cart (<span id="cartCount">0</span>)</button>
+      <button id="ordersBtn" class="nav-link">Orders</button>
+      <span id="userLabel" class="user-label"></span>
+      <button id="authBtn" class="primary">Login</button>
+    </nav>
+  </header>
+
+  <section class="toolbar">
+    <div id="categoryChips" class="chips">
+      <button class="chip active" data-cat="All">All</button>
+      <button class="chip" data-cat="Electronics">Electronics</button>
+      <button class="chip" data-cat="Accessories">Accessories</button>
+      <button class="chip" data-cat="Home">Home</button>
+      <button class="chip" data-cat="Apparel">Apparel</button>
+    </div>
+    <select id="sortSelect">
+      <option value="">Sort: Featured</option>
+      <option value="price_asc">Price: Low to High</option>
+      <option value="price_desc">Price: High to Low</option>
+    </select>
+  </section>
+
+  <main>
+    <div id="productGrid" class="grid"></div>
+  </main>
+
+  <div id="productModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal('productModal')">&times;</button>
+      <div id="productDetail"></div>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal('cartModal')">&times;</button>
+      <h2>Shopping Cart</h2>
+      <div id="cartItems"></div>
+      <div class="cart-footer">
+        <strong>Total: ₹<span id="cartTotal">0</span></strong>
+        <button id="checkoutBtn" class="primary">Place Order</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="ordersModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal('ordersModal')">&times;</button>
+      <h2>Order History</h2>
+      <div id="ordersList"></div>
+    </div>
+  </div>
+
+  <div id="authModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal('authModal')">&times;</button>
+      <h2 id="authTitle">Login</h2>
+      <input id="authName" type="text" placeholder="Full Name" class="hidden" />
+      <input id="authEmail" type="email" placeholder="Email Address" />
+      <input id="authPassword" type="password" placeholder="Password (6+ chars)" />
+      <button id="authSubmitBtn" class="primary" style="width:100%; margin-top:0.5rem;">Continue</button>
+      <p id="toggleAuth" class="toggle-auth">Need an account? Register</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
